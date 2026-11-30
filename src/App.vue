@@ -5,7 +5,9 @@ import HomeView from './views/HomeView.vue';
 
 <template>
   <CinemaHeader></CinemaHeader>
+  <RouterView></RouterView>
   <HomeView></HomeView>
+
 </template>
 
 

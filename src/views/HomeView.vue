@@ -1,9 +1,9 @@
 <script setup>
 import { films } from '@/assets/arena-lapraille';
-import FilmCard from '@/components/FilmCard.vue';
+import FilmList from '@/components/FilmList.vue';
+import AccesView from '../views/AccesView.vue'
 </script>
 
 <template>
-<h1></h1>
-<FilmCard v-for="film in films" :film ="film"></FilmCard>
+  <FilmList :films="films" />
 </template>

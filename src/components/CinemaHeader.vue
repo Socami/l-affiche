@@ -8,5 +8,7 @@ const fullName = computed(() => cinemaName.value + " " + myName.value)
 </script>
 
 <template>
-  {{ fullName }}
+  <h1>
+    {{ fullName }}
+  </h1>
 </template>
